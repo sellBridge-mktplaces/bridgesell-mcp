@@ -1,7 +1,7 @@
 {
   "name": "bridgesell-marketplaces",
   "displayName": "BridgeSell Marketplaces",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read-only answers about your stores in BridgeSell: Amazon and Mercado Livre orders, stock, catalog compliance and finances, plus listings and sync status on Amazon, Mercado Livre, Shopee and TikTok Shop.",
   "author": {
     "name": "BridgeSell Tecnologia LTDA",
@@ -18,5 +18,6 @@
     "orders",
     "inventory"
   ],
-  "privacyPolicyUrl": "https://www.bridgesell.ai/politica-de-privacidade/"
+  "privacyPolicyUrl": "https://www.bridgesell.ai/politica-de-privacidade/",
+  "icon": "./assets/logo.png"
 }
